@@ -38,9 +38,8 @@ Contact Me 👉 📞 +91 9019854584
 <img src="https://github.com/ritish18089/ritish18089/blob/master/seen.png" width="100px" height="100px">   <img src="https://github.com/ritish18089/ritish18089/blob/master/Javad.png" width="100px" height="100px">   <img src="https://github.com/ritish18089/ritish18089/blob/master/javaf.png" width="100px" height="100px">   <img src="https://github.com/ritish18089/ritish18089/blob/master/webd.png" width="100px" height="100px">   <img src="https://github.com/ritish18089/ritish18089/blob/master/ddddddddd.png" width="100px" height="100px">
 
 # 📊 GitHub Stats:
-
-<img src="https://github-readme-stats.shion.dev/api?username=ritish18089&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false" width="400px" height="400px"> <img src="https://streak-stats.demolab.com/?user=ritish18089&theme=github_dark&hide_border=false" width="400px" height="400px">
-<p align="center"><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=ritish18089&theme=github_dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact"></p>
+<img src="https://github-readme-stats.shion.dev/api?username=kannurritish&theme=dark&hide_border=false&include_all_commits=true&count_private=false" width="400px" height="400px">   <img src="https://streak-stats.demolab.com/?user=kannurritish&theme=dark&hide_border=false" width="400px" height="400px">
+<p align="center"><img src="https://github-readme-stats.shion.dev/api/top-langs/?username=kannurritish&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact"></p>
 
 <!-- Snake Game Repo View -->
 <div align="center">
